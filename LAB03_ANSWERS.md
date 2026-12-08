@@ -68,7 +68,30 @@ core.editor=code --wait
 - **ถ้า GitHub ล่ม ยัง Commit ได้หรือไม่:** **สามารถ Commit ได้ตามปกติครับ** เพราะการ `git add` และ `git commit` เป็นการทำงานกับ Local Repository ในเครื่องของตัวเองทั้งหมด นักศึกษาสามารถเขียนโค้ด แตก Branch และ Commit เก็บเวอร์ชันไปเรื่อย ๆ ได้ และเมื่อ GitHub กลับมาใช้งานได้ตามปกติค่อยสั่ง `git push` ส่งงานทั้งหมดขึ้นไปทีเดียว
 
 ## Q6.1 ผล git log --oneline --graph --all --decorate
-[นำผลลัพธ์จริงจากการรันคำสั่ง git log --oneline --graph --all --decorate หลังทำส่วนที่ 5 เสร็จมาวางที่นี่]
+iT@DESKTOP-9B9IKOL UCRT64 /c/devop/devops-lab03-367402360071 (main)
+$ git log --oneline --graph --all --decorate
+* d44c678 (HEAD -> main, origin/main, origin/HEAD) docs: เพิ่มคำตอบ Lab 03
+*   b2dc9b9 Merge branch 'main' of https://github.com/kamint-jpg/devops-lab03-367402360071
+|\
+| * e973e2b feat: เพิ่มฟังก์ชัน power (จากเครื่อง B)
+* | 8d88281 docs: ระบุเวอร์ชันล่าสุดใน README (จากเครื่อง A)
+|/
+*   f5c728e (tag: v1.1.0) Merge branch 'fix/title'
+|\
+| * 7503e1a docs: เปลี่ยนชื่อเป็น Simple Calculator
+* | 12db8f0 docs: เปลี่ยนชื่อเป็น Python Calculator
+|/
+*   4afd91f Merge branch 'feature/divide'
+|\
+| * 28826d0 feat: เพิ่มฟังก์ชัน divide
+* | 900d5cd docs: เพิ่มชื่อผู้จัดทำ
+|/
+* dc3a7ed feat: เพิ่มฟังก์ชัน multiply พร้อมเทสต์
+* 1f47120 Revert "refactor: ปรับปรุง subtract"
+* e4856c1 refactor: ปรับปรุง subtract
+* 199233e (tag: v1.0.0) docs: เพิ่มวิธีรันเทสต์ใน README
+* 064cb99 test: เพิ่ม unit test และ .gitignore
+* 61d3db3 feat: เพิ่มฟังก์ชัน add และ subtract
 
 ## Q6.2
 - **จะถูกตรวจพบเมื่อไร:** จะถูกตรวจพบ **ทันทีที่นักศึกษาสั่ง `git push` Commit นั้นขึ้นไปยัง GitHub** เพราะ GitHub Actions จะทำงานอัตโนมัติตาม Trigger (on push) และสั่งรัน `python -m unittest` ซึ่งผลลัพธ์จะขึ้นสถานะ Failed (กากบาทสีแดง) แจ้งเตือนทีมทันที
